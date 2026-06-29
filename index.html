@@ -1,0 +1,54 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X Articles Draft CLI</title>
+  <meta name="description" content="A personal local tool for creating X Articles drafts from Markdown files.">
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; font-family: Arial, sans-serif; line-height: 1.7; color: #18212f; background: #f6f8fb; }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 20px 72px; background: #fff; min-height: 100vh; }
+    h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 16px; }
+    h2 { font-size: 1.25rem; margin-top: 32px; }
+    p, li { font-size: 1rem; }
+    nav { display: flex; gap: 14px; flex-wrap: wrap; margin: 24px 0 36px; }
+    a { color: #0f62fe; }
+    .note { padding: 14px 16px; background: #eef4ff; border-left: 4px solid #2f6fed; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>X Articles Draft CLI</h1>
+    <p class="note">A personal local tool for converting Markdown articles into X Articles draft format.</p>
+
+    <nav>
+      <a href="./index.html">Home</a>
+      <a href="./terms.html">Terms of Use</a>
+      <a href="./privacy.html">Privacy Policy</a>
+    </nav>
+
+    <h2>Purpose</h2>
+    <p>X Articles Draft CLI is used by the owner to create draft articles for their own X account from Markdown files edited locally.</p>
+
+    <h2>What the tool does</h2>
+    <ul>
+      <li>Converts locally edited Markdown articles into DraftJS content_state JSON.</li>
+      <li>Creates X Articles drafts for the user's own account.</li>
+      <li>Uploads user-provided article images through the X Media API when needed.</li>
+      <li>Allows local preview and JSON review before creating a draft.</li>
+    </ul>
+
+    <h2>What the tool does not do</h2>
+    <ul>
+      <li>It does not automatically publish articles.</li>
+      <li>It does not scrape, collect, monitor, or analyze third-party X data.</li>
+      <li>It does not access DMs, follower lists, or private user data.</li>
+      <li>It is not used for spam, advertising automation, or high-volume automated posting.</li>
+    </ul>
+
+    <h2>Data handling</h2>
+    <p>Article files, images, and API credentials are managed locally by the user. API credentials are stored in a local .env file and are not stored on an external server.</p>
+  </main>
+</body>
+</html>
